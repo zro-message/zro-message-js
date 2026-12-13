@@ -1,0 +1,52 @@
+{
+  "name": "zro-message",
+  "version": "0.1.0",
+  "description": "Zero-dependency, production-grade TypeScript/JavaScript SDK for zromessage (ZROv1) supporting Node.js and Bun.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Lucifer07/zro-message-js.git"
+  },
+  "type": "module",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/esm/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "zromessage",
+    "message-broker",
+    "pubsub",
+    "queue",
+    "low-latency",
+    "uuidv7",
+    "nodejs",
+    "bun",
+    "typescript"
+  ],
+  "scripts": {
+    "build:esm": "tsc -p tsconfig.json",
+    "build:cjs": "tsc -p tsconfig.cjs.json && node -e \"require('fs').writeFileSync('dist/cjs/package.json', '{\\\"type\\\":\\\"commonjs\\\"}\\n')\"",
+    "build": "npm run build:esm && npm run build:cjs",
+    "test": "node --test test/sdk.test.mjs",
+    "test:bun": "bun test test/sdk.test.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
