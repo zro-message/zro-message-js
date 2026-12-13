@@ -1,4 +1,4 @@
-# zro-message (Node.js & Bun TypeScript/JavaScript SDK)
+# @zro-message/client (Node.js & Bun TypeScript/JavaScript SDK)
 
 Official **zero-dependency**, production-grade TypeScript & JavaScript SDK for [**zromessage**](https://github.com/zro-message/zro-message) (`ZROv1` binary wire protocol) — works natively on **Node.js 18+** and **Bun 1.0+** with full ESM, CommonJS, and TypeScript `.d.ts` support.
 
@@ -14,10 +14,10 @@ Official **zero-dependency**, production-grade TypeScript & JavaScript SDK for [
 
 ```bash
 # npm / Node.js
-npm install zro-message
+npm install @zro-message/client
 
 # Bun
-bun add zro-message
+bun add @zro-message/client
 ```
 
 ---
@@ -28,7 +28,7 @@ bun add zro-message
 import {
   DeliveryCategory,
   ZroClient,
-} from "zro-message";
+} from "@zro-message/client";
 
 const client = await ZroClient.connect("127.0.0.1:7222", {
   // authToken: "your-secret-token",
@@ -86,7 +86,7 @@ for await (const msg of sub) {
 ### Smart 1-Hop Multi-Raft `ZroClusterClient`
 
 ```ts
-import { ZroClusterClient } from "zro-message";
+import { ZroClusterClient } from "@zro-message/client";
 
 const cluster = await ZroClusterClient.connect([
   "127.0.0.1:7221",
@@ -103,7 +103,7 @@ await cluster.close();
 ### CommonJS (`require`)
 
 ```js
-const { ZroClient } = require("zro-message");
+const { ZroClient } = require("@zro-message/client");
 ```
 
 ---

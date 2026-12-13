@@ -1,5 +1,5 @@
 {
-  "name": "zro-message",
+  "name": "@zro-message/client",
   "version": "0.1.0",
   "description": "Zero-dependency, production-grade TypeScript/JavaScript SDK for zromessage (ZROv1) supporting Node.js and Bun.",
   "license": "Apache-2.0",
