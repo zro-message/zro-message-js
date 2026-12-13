@@ -5,7 +5,7 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Lucifer07/zro-message-js.git"
+    "url": "git+https://github.com/zro-message/zro-message-js.git"
   },
   "type": "module",
   "main": "./dist/cjs/index.js",

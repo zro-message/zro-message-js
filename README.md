@@ -1,6 +1,6 @@
 # zro-message (Node.js & Bun TypeScript/JavaScript SDK)
 
-Official **zero-dependency**, production-grade TypeScript & JavaScript SDK for [**zromessage**](https://github.com/Lucifer07/zro-message) (`ZROv1` binary wire protocol) — works natively on **Node.js 18+** and **Bun 1.0+** with full ESM, CommonJS, and TypeScript `.d.ts` support.
+Official **zero-dependency**, production-grade TypeScript & JavaScript SDK for [**zromessage**](https://github.com/zro-message/zro-message) (`ZROv1` binary wire protocol) — works natively on **Node.js 18+** and **Bun 1.0+** with full ESM, CommonJS, and TypeScript `.d.ts` support.
 
 - **Zero Runtime Dependencies**: Uses only `node:net`, `node:tls`, and `node:crypto` — no native C++ addons, no `node-gyp` build issues.
 - **Full `ZROv1` Protocol**: 48-byte binary framing, Castagnoli CRC32C, client-side monotonic RFC 9562 `UUIDv7`, `PUB_BATCH`, `ExtHeader::OriginClusterId` (multi-region anti-loop).
